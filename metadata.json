@@ -1,0 +1,6 @@
+{
+  "name": "Dokle Živinice",
+  "description": "Multiplayer kviz utrka od Višće do Bingo City Centra u Živinicama — 8 rundi, 30 sekundi po pitanju i 500 pitanja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
